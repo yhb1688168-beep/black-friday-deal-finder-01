@@ -1,0 +1,175 @@
+/* Friday Verdict: cream paper, ink text, one red sale accent. Built to read
+   at a glance, on a desktop and on a phone. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 1080px;
+  padding: 0 16px 48px;
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #191713;
+  background: #faf6ef;
+}
+
+a { color: #0b5d3b; }
+a:hover { text-decoration-thickness: 2px; }
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  align-items: baseline;
+  padding: 18px 0 12px;
+  border-bottom: 3px solid #191713;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #191713;
+  text-decoration: none;
+}
+
+.brand-sub { color: #6b645a; font-size: 15px; }
+
+.hero { padding: 20px 0 8px; }
+.hero h1 { font-size: 40px; line-height: 1.1; margin: 0 0 6px; letter-spacing: -1px; }
+.tagline { font-size: 19px; margin: 0 0 10px; }
+.stats { margin: 0 0 6px; }
+.note { color: #6b645a; font-size: 15px; margin: 0; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  align-items: end;
+  margin: 18px 0 8px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #e3dccb;
+  border-radius: 10px;
+}
+
+.controls label { font-size: 14px; font-weight: 600; color: #4c463d; }
+.controls input, .controls select {
+  display: block;
+  margin-top: 4px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 16px;
+  border: 1px solid #b9b0a0;
+  border-radius: 6px;
+  background: #fff;
+  color: #191713;
+}
+.controls input { min-width: 220px; }
+
+.count { color: #6b645a; font-size: 15px; margin: 4px 0 14px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e3dccb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-top { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4c463d;
+}
+
+.verdict {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.v-low { background: #0b5d3b; color: #fff; }
+.v-strong { background: #d9f0df; color: #0b5d3b; }
+.v-solid { background: #fdf0c4; color: #6b4e00; }
+.v-routine { background: #eee9df; color: #6b645a; }
+
+.card h3 { margin: 10px 0 2px; font-size: 19px; line-height: 1.3; }
+.card h3 a { color: #191713; text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.store { margin: 0 0 8px; font-weight: 600; color: #4c463d; }
+
+.price { margin: 0; font-size: 24px; font-weight: 800; }
+.price s { font-size: 16px; font-weight: 400; color: #8a8272; }
+.price .off, .off {
+  font-size: 14px;
+  font-weight: 800;
+  color: #b3261e;
+  background: #fdecea;
+  padding: 2px 7px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.price.big { font-size: 32px; }
+.save { margin: 2px 0 8px; font-weight: 600; color: #0b5d3b; }
+.evidence { margin: 0 0 8px; font-size: 15px; }
+.checked { margin: auto 0 10px; font-size: 13px; color: #8a8272; }
+.links { margin: 0; display: flex; gap: 8px; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border: 1px solid #0b5d3b;
+  border-radius: 6px;
+  color: #0b5d3b;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+}
+.btn:hover { background: #e8f4ec; }
+.store-btn { background: #0b5d3b; color: #fff; }
+.store-btn:hover { background: #094c31; }
+.btn.big { font-size: 17px; padding: 12px 18px; }
+
+.detail { background: #fff; border: 1px solid #e3dccb; border-radius: 10px; padding: 20px 22px; margin-top: 16px; }
+.detail h1 { margin: 10px 0 2px; font-size: 30px; line-height: 1.2; }
+.detail h2 { font-size: 20px; margin: 22px 0 6px; }
+.detail p { margin: 0 0 10px; }
+.back { margin: 16px 0 0; }
+
+.compare { border-collapse: collapse; width: 100%; margin: 8px 0; }
+.compare th, .compare td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3dccb; }
+.compare th { font-size: 14px; color: #4c463d; }
+
+.empty { grid-column: 1 / -1; font-size: 18px; }
+
+footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid #e3dccb;
+  color: #6b645a;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .hero h1 { font-size: 32px; }
+  .grid { grid-template-columns: 1fr; }
+  .controls input { min-width: 0; width: 100%; }
+  .controls label { flex: 1 1 45%; }
+  .controls label:first-child { flex-basis: 100%; }
+  .detail { padding: 16px; }
+  .detail h1 { font-size: 24px; }
+  .price.big { font-size: 28px; }
+}
