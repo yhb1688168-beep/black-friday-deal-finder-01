@@ -1,3 +1,11 @@
+// Friday Verdict — the entry this file hands in.
+// Forty deals, checked on 28 Nov 2026 against the roundups named on each
+// card, each with its own verdict computed from its two prices. The program
+// below is the hand-in step only: it copies the finished site and its
+// screenshots into the output directory and writes the dossier the judge
+// reads. The site itself lives in app/ and was built and tested apart
+// from this file.
+//
 // A working black-friday-deal-finder-01 entry (Node 22, standard library only): the site is this directory's app/
 // folder, plain static files a browser opens at app/index.html (ES modules, CSS, no build step), its deals held in its
 // own files: nothing it runs, styles or shows loads over the network, and each deal links out to its store. The program
